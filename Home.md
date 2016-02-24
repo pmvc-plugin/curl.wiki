@@ -4,3 +4,4 @@
 ## POST has two encoding
    * application/x-www-form-urlencoded
    * multipart/form-data
+   * http://php.net/manual/en/function.curl-setopt.php#refsect1-function.curl-setopt-notes
