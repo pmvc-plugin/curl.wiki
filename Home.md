@@ -9,3 +9,6 @@
 ## Curl Option
    * http://php.net/manual/en/function.curl-setopt.php
    * https://github.com/bagder/curl/blob/master/docs/libcurl/symbols-in-versions
+
+## Curl error message
+   * https://curl.haxx.se/libcurl/c/libcurl-errors.html
