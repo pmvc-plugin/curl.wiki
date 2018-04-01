@@ -13,3 +13,6 @@
 
 ## Curl error message
    * https://curl.haxx.se/libcurl/c/libcurl-errors.html
+
+## Keep alive
+https://github.com/pmvc/heroku-config/wiki/Keep-Alive
